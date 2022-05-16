@@ -3,10 +3,8 @@ text
 
 # Staff Types
 ## Iron Staff
-![](https://i.imgur.com/V5Vjuxm.png)
-textaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-aaaaaaaaaaaaaaaa
-aaaaa
+![](https://i.imgur.com/V5Vjuxm.png)  
+text
 ## Gold Staff
 text
 ## Netherite Staff
