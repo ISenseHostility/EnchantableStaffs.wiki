@@ -1,11 +1,11 @@
 # Advancement List
 ## Staff Novice
-text
+Obtain a single staff.
 ## Staff Expert
-text
+Obtain all normal (non-reinforced or plated) staffs.
 ## Staff Master
-text
+Obtain all staffs.
 ## First Spell
-text
+Enchant a single staff.
 ## Healing Master
-text
+Obtain every single healing enchantment for staffs.
