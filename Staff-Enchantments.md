@@ -12,11 +12,13 @@ text
 text
 ## Critical
 text
-## CureIllness
+## Cure Illness
 text
 ## Draconic Fireball
 text
 ## Dragon Breath
+text
+## Elemental Efficiency
 text
 ## Explosion
 text
