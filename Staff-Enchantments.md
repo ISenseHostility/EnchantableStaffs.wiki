@@ -7,6 +7,8 @@ Staff Enchantments are, as the name suggests, enchantments that are meant for a 
 # Enchantment List
 ## Area Heal
 Area Heal heals all entities around the user for 2 hearts.
+## Bite
+Bite summons a single Evoker Fang up to 50 blocks away.
 ## Cleansing
 Cleansing removes all curses from the item in the user's off-hand.
 ## Create Lava
@@ -31,6 +33,8 @@ Fireball shoots a powerful, or not-so powerful, fireball.
 Flame Breath fires flames in a line from the user to 8 blocks in front of them, setting fire to entities in the process.
 ## Freeze Breath
 Freeze Breath fires a line of cold air to 8 blocks in front of them, freezing all entities during the process.
+## Garden Growth
+Garden Growth works as a magic bone meal.
 ## Gills
 Gills gives the user gills temporarily, which allows you to breathe underwater, but not on land.
 ## Glow
@@ -39,6 +43,8 @@ Glow gives all entities except the user glowing in a radius around the user.
 Greater Heal heals the user for 3 hearts, but has a longer cooldown than heal.
 ## Heal
 Heal heals the user for 2,5 hearts.
+## Healing Ray
+Healing Ray heals all entities in a ray in front of the user.
 ## Lightning Bolt
 Lightning Bolt smites your enemies from up to 100 blocks away.
 ## Lightning Circle
@@ -61,3 +67,5 @@ Turn Undead hurts all undead monsters in an area around where the user is aiming
 Warp let's you set a warp point when shift right-clicking. If you have set a warp point, right-clicking teleports you back to your warp point, granted you are in the same dimension.
 ## Weather Alteration
 Weather Alteration changes the weather.
+## Wither Skull 
+Wither Skull shoots out the Wither Skull attack from the Wither boss. Hold shift while firing to shoot a slower, more powerful version.
