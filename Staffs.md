@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/76401410/179374982-c4505b88-0f97-48e2-8b81-b163c1fe98fe.png)
+
 # What do staffs do?
 Staffs are items that can hold a single Staff Enchantment. Right-clicking while holding an enchanted staff, whether that's in your main or off-hand, will start the action associated with that enchantment (ex. Fireball will shoot a fireball). Additionally to staff enchantments, staffs can also hold the unbreaking and mending enchantments. You may encounter 'Limited Enchantability' in the enchantment table when trying to enchant a staff. This means you need to place more bookshelves or place a staff with higher enchantability in the enchantment table slot.
 
