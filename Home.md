@@ -1,4 +1,4 @@
-![](https://camo.githubusercontent.com/4f02eee34e41591cc38a1bb495db766b26b61a8571c8de1bf988ef8b021a3728/68747470733a2f2f692e696d6775722e636f6d2f6d59666a4a31452e706e67)
+![image](https://user-images.githubusercontent.com/76401410/179374896-dcb99036-22fb-4dee-b59f-3e53a3401928.png)
 
 ## What is Enchantable Staffs?
 
