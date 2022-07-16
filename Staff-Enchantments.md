@@ -7,6 +7,7 @@ Staff Enchantments are, as the name suggests, enchantments that are meant for a 
 # Enchantment List
 ## Area Heal
 Area Heal heals all entities around the user for 2 hearts.   
+   
 Charge Cost: 300   
 Element: Pure
 ## Bite
