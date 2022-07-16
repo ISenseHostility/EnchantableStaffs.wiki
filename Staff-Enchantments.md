@@ -6,7 +6,9 @@ Staff Enchantments are, as the name suggests, enchantments that are meant for a 
 
 # Enchantment List
 ## Area Heal
-Area Heal heals all entities around the user for 2 hearts.
+Area Heal heals all entities around the user for 2 hearts.   
+Charge Cost: 300   
+Element: Pure
 ## Bite
 Bite summons a single Evoker Fang up to 50 blocks away.
 ## Cleansing
