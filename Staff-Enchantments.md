@@ -1,5 +1,8 @@
+
+![image](https://user-images.githubusercontent.com/76401410/179374936-1330ad65-f2f3-4e6d-a8ac-b535608c9f01.png)
+
 # What do Staff Enchantments do?
-text
+Staff Enchantments are, as the name suggests, enchantments that are meant for a staff. Right-clicking while holding a staff enchanted with a staff enchantment, whether that's in your main or off-hand, will start the action associated with that enchantment (ex. Fireball will shoot a fireball).
 
 # Enchantment List
 ## Area Heal
