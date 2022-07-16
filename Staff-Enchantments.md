@@ -6,58 +6,58 @@ Staff Enchantments are, as the name suggests, enchantments that are meant for a 
 
 # Enchantment List
 ## Area Heal
-text
+Area Heal heals all entities around the user for 2 hearts.
 ## Cleansing
-text
+Cleansing removes all curses from the item in the user's off-hand.
 ## Create Lava
-text
+Create Lava creates a lava source block at the block you're aiming at up to 100 blocks away.
 ## Create Water
-text
+Create Water creates a water source block at the block you're aiming at up to 100 blocks away.
 ## Critical
-text
+Critical boosts the critical strike chance of all weapons.
 ## Cure Illness
-text
+Cure Illness removes all negative status effects from the user.
 ## Draconic Fireball
-text
+Draconic Fireball shoots a draconic fireball that leaves a pool of dragon's breath on impact.
 ## Dragon Breath
-text
+Dragon Breath fires a line of dragon's breath up to 12 blocks away from the user.
 ## Elemental Efficiency
-text
+Elemental Efficiency reduces the amount of charge necessary to cast a spell of a specific element.
 ## Explosion
-text
+Explosion casts a powerful explosion magic up to 100 blocks away.
 ## Fireball
-text
+Fireball shoots a powerful, or not-so powerful, fireball.
 ## Flame Breath
-text
+Flame Breath fires flames in a line from the user to 8 blocks in front of them, setting fire to entities in the process.
 ## Freeze Breath
-text
+Freeze Breath fires a line of cold air to 8 blocks in front of them, freezing all entities during the process.
 ## Gills
-text
+Gills gives the user gills temporarily, which allows you to breathe underwater, but not on land.
 ## Glow
-text
+Glow gives all entities except the user glowing in a radius around the user.
 ## Greater Heal
-text
+Greater Heal heals the user for 3 hearts, but has a longer cooldown than heal.
 ## Heal
-text
+Heal heals the user for 2,5 hearts.
 ## Lightning Bolt
-text
+Lightning Bolt smites your enemies from up to 100 blocks away.
 ## Lightning Circle
-text
+Lightning Circle summons a circle of lightning bolts around the user.
 ## Magical Strengthening
-text
+Magical Strengthening strengthens the weapon in the off-hand for 2 minutes.
 ## Necromancy
-text
+Necromancy summons an undead monster to fight for you.
 ## Ring of Fire
-text
+Ring of Fire summons a ring of fire around the user.
 ## Spectral Wings
-text
+Spectral Wings gives the user a temporary elytra, the elytra stays for 1 minute and your chestplate will be returned when it vanishes.
 ## Summon Skeleton Horse
-text
+Summon Skeleton Horse summons a tamed skeleton horse with a saddle.
 ## Teleport
-text
+Teleport let's you teleport to the block you're aiming at, up to 100 blocks away.
 ## Turn Undead
-text
+Turn Undead hurts all undead monsters in an area around where the user is aiming at, up to 50 blocks away.
 ## Warp
-text
+Warp let's you set a warp point when shift right-clicking. If you have set a warp point, right-clicking teleports you back to your warp point, granted you are in the same dimension.
 ## Weather Alteration
-text
+Weather Alteration changes the weather.
