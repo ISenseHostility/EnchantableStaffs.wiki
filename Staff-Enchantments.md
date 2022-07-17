@@ -159,7 +159,7 @@ Element: Ender
 Weather Alteration changes the weather.   
    
 Charge cost: 100   
-Element: Pure
+Element: Water, Lightning, Fire
 ## Wither Skull 
 Wither Skull shoots out the Wither Skull attack from the Wither boss. Hold shift while firing to shoot a slower, more powerful version.   
    
