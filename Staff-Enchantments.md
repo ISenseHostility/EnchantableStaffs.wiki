@@ -55,6 +55,11 @@ Elemental Efficiency reduces the amount of charge necessary to cast a spell of a
    
 Charge cost: 900   
 Element: None
+## Evoker Fangs
+Evoker Fangs summons the evoker's fang attack on the nearest entity in a 10 block range.   
+   
+Charge cost: 200   
+Element: Summon
 ## Explosion
 Explosion casts a powerful explosion magic up to 100 blocks away.   
    
@@ -125,6 +130,11 @@ Necromancy summons an undead monster to fight for you.
    
 Charge cost: 100   
 Element: Undead
+## Ring of Fangs
+Ring of Fangs summons a ring of Evoker Fangs around the user.   
+   
+Charge cost: 200  
+Element: Summon
 ## Ring of Fire
 Ring of Fire summons a ring of fire around the user.   
    
@@ -140,6 +150,11 @@ Summon Skeleton Horse summons a tamed skeleton horse with a saddle.
    
 Charge cost: 80   
 Element: Summon, Undead
+## Summon Vex
+Summon Vex summons a friendly vex that attacks other monsters with the exception of creepers.   
+   
+Charge cost: 200   
+Element: Summon
 ## Teleport
 Teleport lets you teleport to the block you're aiming at, up to 100 blocks away.   
    
